@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Stalin — CS student at IIT Palakkad. ML, full-stack web development, and competitive programming." />
+  <title>Stalin Yarra | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="nuclearCanvas" class="nuclear-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">SM<span class="accent">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">
+          <span class="status-dot"></span>
+          B.Tech CSE · IIT Palakkad
+        </p>
+        <h1 class="hero-title reveal">
+          <span class="hero-line">I'm</span>
+          <div class="hero-particle-anchor" id="heroParticleText" aria-hidden="true"></div>
+          <span class="sr-only">Stalin</span>
+        </h1>
+        <p class="hero-tagline reveal">
+          I build <em>ML pipelines</em>, <em>full-stack apps</em>, and systems that turn data into decisions.
+        </p>
+        <p class="hero-typed reveal" aria-live="polite">
+          <span id="typedText"></span><span class="typed-cursor">|</span>
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/stalin-yarra" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <a href="tel:+918639138814">+91 86391 38814</a>
+          <span class="sep">·</span>
+          <a href="mailto:112301039@smail.iitpkd.ac.in">112301039@smail.iitpkd.ac.in</a>
+          <span class="sep">·</span>
+          <span>Palakkad, Kerala</span>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span>Scroll</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">01 — About</span>
+          <h2 class="section-title">Engineer at the intersection of <span class="highlight">ML</span> & <span class="highlight">software</span></h2>
+        </header>
+
+        <div class="about-layout">
+          <aside class="profile-panel reveal">
+            <div class="profile-frame">
+              <div class="profile-orbit profile-orbit-1" aria-hidden="true"></div>
+              <div class="profile-orbit profile-orbit-2" aria-hidden="true"></div>
+              <div class="profile-nucleus" aria-hidden="true"></div>
+              <img
+                src="assets/profile.png"
+                alt="Stalin — Computer Science student at IIT Palakkad"
+                class="profile-photo"
+                width="280"
+                height="280"
+                loading="lazy"
+              />
+              <div class="profile-fallback" aria-hidden="true">S</div>
+            </div>
+            <div class="profile-meta">
+              <h3 class="profile-name">Stalin</h3>
+              <p class="profile-role">B.Tech CSE · IIT Palakkad</p>
+              <p class="profile-location">Palakkad, Kerala</p>
+              <div class="profile-links">
+                <a href="https://github.com/stalin-yarra" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/stalin-yarra" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:112301039@smail.iitpkd.ac.in">Email</a>
+              </div>
+            </div>
+          </aside>
+
+          <div class="about-main">
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h3>Career Objective</h3>
+            <p>
+              Computer Science Engineering student seeking opportunities to apply technical knowledge,
+              sharpen problem-solving skills, and contribute to meaningful products while learning from
+              experienced teams.
+            </p>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat">
+              <span class="stat-value" data-count="4">0</span>
+              <span class="stat-label">Major Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-count="10">0</span>
+              <span class="stat-label">ML Models Benchmarked</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-count="6">0</span>
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">~90%</span>
+              <span class="stat-label">Best ML Accuracy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="electives reveal">
+          <h4>Elective Courses</h4>
+          <div class="tag-cloud">
+            <span>Optimization</span>
+            <span>Differential Equations</span>
+            <span>Parallel Programming</span>
+            <span>Nanoscience</span>
+            <span>Probability</span>
+            <span>Japanese</span>
+            <span>Ethics</span>
+            <span>Public Policy</span>
+          </div>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">02 — Skills</span>
+          <h2 class="section-title">Technical toolkit</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">C</div>
+            <h3>C Programming</h3>
+            <p>Pointers, memory management, arrays, strings, and modular structured programming.</p>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">DSA</div>
+            <h3>Data Structures & Algorithms</h3>
+            <p>Arrays, linked lists, stacks, queues, trees, graphs, recursion, sorting & searching — coursework + competitive programming.</p>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">Py</div>
+            <h3>Python</h3>
+            <p>Control flow, functions, file I/O, OOP, and practical mini-projects from foundations to intermediate level.</p>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Full-Stack Web</h3>
+            <p>HTML5, CSS3, Vanilla JS, Node.js, Express, MongoDB, REST API design, JWT auth, and deployment.</p>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">ML</div>
+            <h3>Machine Learning</h3>
+            <p>Feature engineering, augmentation, ensemble methods, LOOCV, Streamlit dashboards, and signal classification.</p>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon">AI</div>
+            <h3>Generative AI</h3>
+            <p>LLM integration (Groq), Hugging Face deployment, and hands-on GenAI model workshops.</p>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">03 — Projects</span>
+          <h2 class="section-title">Selected work</h2>
+        </header>
+
+        <div class="projects-list">
+          <article class="project-card featured reveal" data-tilt>
+            <div class="project-badge">Featured · OELP IIT Palakkad</div>
+            <div class="project-content">
+              <span class="project-date">Jan – May 2026</span>
+              <h3>Microwave Target Classification using ML</h3>
+              <p class="project-mentor">Mentor: Prof. Sukomal Dey</p>
+              <p>
+                End-to-end ML system classifying objects by material, shape, and size from CST Studio Suite
+                microwave S11 scattering signals. Extracted 232 features per signal (raw, FFT, statistical,
+                energy, derivative, segment-based); applied augmentation to expand a limited dataset.
+              </p>
+              <ul class="project-highlights">
+                <li>Benchmarked 10 models with LOOCV — Extra Trees ~90% material accuracy</li>
+                <li>Real-time Streamlit dashboard: upload, live prediction, confusion matrix, speed vs. accuracy</li>
+              </ul>
+              <div class="project-tech">
+                <span>Python</span><span>scikit-learn</span><span>Streamlit</span><span>FFT</span><span>LOOCV</span>
+              </div>
+              <a href="https://github.com/stalin-yarra/Microwave-Target-Classification-ML" target="_blank" rel="noopener noreferrer" class="project-link">
+                View on GitHub →
+              </a>
+            </div>
+            <div class="project-visual">
+              <div class="viz-ring"></div>
+              <span class="viz-label">90%</span>
+              <span class="viz-sublabel">Material Acc.</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <span class="project-date">2025</span>
+            <h3>Campus Event Dashboard</h3>
+            <p>
+              Full-stack platform for campus events, clubs, registrations, and General Championship (GC) points
+              at IIT Palakkad — JWT auth, OTP email verification, admin & organizer dashboards, calendar, and leaderboards.
+            </p>
+            <div class="project-tech">
+              <span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>Nodemailer</span>
+            </div>
+            <a href="https://github.com/stalin-yarra/campus-event-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <span class="project-date">2025</span>
+            <h3>AI-Powered Student Mentor Portfolio</h3>
+            <p>
+              Conversational mentor chatbot using Groq LLM, deployed on Hugging Face Spaces with a custom
+              HTML/CSS/JS persona interface — bridging LLMs and portfolio UX.
+            </p>
+            <div class="project-tech">
+              <span>Groq LLM</span><span>Hugging Face</span><span>JavaScript</span>
+            </div>
+            <a href="https://github.com/stalin-yarra/stalin-ai-portfolio" target="_blank" rel="noopener noreferrer" class="project-link">GitHub →</a>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <span class="project-date">Apr – May 2024</span>
+            <h3>Tic Tac Toe (Python + Tkinter)</h3>
+            <p>
+              GUI game with turn management, win/draw detection, and reset — built collaboratively in a team of three
+              with a focus on smooth, user-friendly gameplay.
+            </p>
+            <div class="project-tech">
+              <span>Python</span><span>Tkinter</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">04 — Education</span>
+          <h2 class="section-title">Academic journey</h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">Present</span>
+              <h3>B.Tech — Computer Science & Engineering</h3>
+              <p class="timeline-place">Indian Institute of Technology, Palakkad</p>
+              <p class="timeline-grade">CGPA: <strong>6.69</strong> (current)</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2023</span>
+              <h3>Class XII</h3>
+              <p class="timeline-place">Narayana Junior College, Vijayawada</p>
+              <p class="timeline-grade"><strong>98%</strong></p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <span class="timeline-year">2021</span>
+              <h3>Class X</h3>
+              <p class="timeline-place">Indian Public School, Mulagalampadu</p>
+              <p class="timeline-grade"><strong>98%</strong></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">05 — Certifications</span>
+          <h2 class="section-title">Continuous learning</h2>
+        </header>
+
+        <div class="certs-grid">
+          <article class="cert-card reveal">
+            <span class="cert-date">Jan – Apr 2026</span>
+            <h3>Introduction to Machine Learning</h3>
+            <p class="cert-issuer">NPTEL · IIT Madras · Elite Certificate</p>
+            <p>Score 67% · Assignments 23.81/25 · Exam 43.63/75 · 4 UGC credits · Roll: NPTEL26CS74S262700328</p>
+          </article>
+          <article class="cert-card reveal">
+            <span class="cert-date">Mar 2026</span>
+            <h3>AI for Students: Build Your Own Generative AI Model</h3>
+            <p class="cert-issuer">NxtWave · Mr. Abhinav Devaguptapu</p>
+          </article>
+          <article class="cert-card reveal">
+            <span class="cert-date">Feb – Mar 2026</span>
+            <h3>GenAI Powered Data Analytics Job Simulation</h3>
+            <p class="cert-issuer">Tata Group via Forage</p>
+            <p>EDA, delinquency prediction, business reporting, and AI-driven collections strategy.</p>
+          </article>
+          <article class="cert-card reveal">
+            <span class="cert-date">Jul 2025</span>
+            <h3>Python for Beginners</h3>
+            <p class="cert-issuer">Simplilearn SkillUp</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-label">06 — Contact</span>
+          <h2 class="section-title">Let's build something <span class="highlight">extraordinary</span></h2>
+        </header>
+
+        <div class="contact-grid reveal">
+          <div class="contact-links">
+            <a href="mailto:112301039@smail.iitpkd.ac.in" class="contact-card">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">112301039@smail.iitpkd.ac.in</span>
+            </a>
+            <a href="tel:+918639138814" class="contact-card">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+91 86391 38814</span>
+            </a>
+            <a href="https://github.com/stalin-yarra" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">stalin-yarra</span>
+            </a>
+            <a href="https://www.linkedin.com/in/yarra-stalin-570491361/" target="_blank" rel="noopener noreferrer" class="contact-card">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">Connect →</span>
+            </a>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <p class="form-note">Opens your email client with a pre-filled message.</p>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Hi Stalin, I'd like to discuss..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Stalin. Crafted with purpose.</p>
+      <a href="#hero" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="physics.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
